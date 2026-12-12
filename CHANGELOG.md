@@ -1,5 +1,5 @@
 
-# 📌Klipse - Changelog
+# 📌Lokom - Changelog
 
 In-depth changelog of the new versions of the pack.
 
